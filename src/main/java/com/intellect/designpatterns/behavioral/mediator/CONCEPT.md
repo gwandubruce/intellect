@@ -4,14 +4,14 @@
 
 **Think of Mediator Pattern as an Air Traffic Controller**
 
-- Multiple airplanes (colleagues) need to communicate
+- Multiple airplanes (colleagues) need to communicate...pilots want to communicate between themselves to avoid accidents, but they do that via a traffic controller
 - Instead of talking directly, they talk through controller (mediator)
 - Controller coordinates communication and prevents chaos
 - Reduces direct dependencies between airplanes
 
 ## 📚 Core Concept
 
-**Mediator = Centralized Communication = Reduces Coupling**
+**Mediator = Centralized Communication = Reduces Coupling**  Mediator...centralized communication , reduces coupling
 
 Defines an object that encapsulates how a set of objects interact, promoting loose coupling by keeping objects from referring to each other explicitly.
 

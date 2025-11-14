@@ -6,7 +6,7 @@
 
 - Last In, First Out (LIFO)
 - Add plate on top, remove from top
-- Can only access the top plate
+- Can only access the top plate // you can only access the top // you add on top and you remove from top
 
 ## 📚 Core Concept
 

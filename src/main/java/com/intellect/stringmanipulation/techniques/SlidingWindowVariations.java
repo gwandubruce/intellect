@@ -53,6 +53,9 @@ public class SlidingWindowVariations {
             return 0;
         }
         
+        pattern = pattern.toLowercase();
+        text = text.toLowercase();
+        
         int[] patternFreq = new int[26];
         int[] windowFreq = new int[26];
         int count = 0;
@@ -66,14 +69,14 @@ public class SlidingWindowVariations {
         for (int i = 0; i < text.length(); i++) {
             windowFreq[text.charAt(i) - 'a']++;
             
-            // Remove leftmost character if window exceeds pattern length
-            if (i >= pattern.length()) {
-                windowFreq[text.charAt(i - pattern.length()) - 'a']--;
-            }
-            
             // Check if window matches pattern
             if (i >= pattern.length() - 1 && Arrays.equals(patternFreq, windowFreq)) {
                 count++;
+            }
+            
+            // Remove leftmost character if window exceeds pattern length
+            if (i >= pattern.length()) {
+                windowFreq[text.charAt(i - pattern.length()) - 'a']--;
             }
         }
         

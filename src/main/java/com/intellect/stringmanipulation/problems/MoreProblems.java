@@ -56,7 +56,7 @@ public class MoreProblems {
             
             map.computeIfAbsent(key, k -> new ArrayList<>()).add(str);
         }
-        
+        count
         return new ArrayList<>(map.values());
     }
     

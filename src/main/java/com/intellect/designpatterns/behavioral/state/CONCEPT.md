@@ -7,13 +7,14 @@
 - Traffic light has states: Red, Yellow, Green
 - Each state has different behavior (what happens when you press button)
 - Light transitions between states (Red → Green → Yellow → Red)
-- Behavior changes based on current state
+- Behavior changes based on current state // Object behaviour changes with state, state specific behaviour // object alters it's behaviour when state changes, appearing as if the object changed its class
+different behaviour per state
 
 ## 📚 Core Concept
 
 **State = Object Behavior Changes with State = State-Specific Behavior**
 
-Allows an object to alter its behavior when its internal state changes, appearing as if the object changed its class.
+Allows an object to alter its behavior when its internal state changes, appearing as if the object changed its class. Key is to replace if - else withn polymorphism
 
 ## 🧠 Memory Aids
 

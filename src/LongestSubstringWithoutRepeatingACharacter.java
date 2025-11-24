@@ -7,19 +7,19 @@ public class LongestSubstringWithoutRepeatingACharacter {
     aaaaabbbcdeeefdc
     abcddefghi
 
-    so all the pointers left , the one that is behind, and  right the that is ahead  move in one direction
+    so all the pointers, left , the one that is behind, and  right, the that is ahead  move in one direction
     but one, the right one moves ahead and that many times whilst left is stagnant and all this time maxLen is being decided
-    so the longer left is immovable the greater the length, and this is decided by duplicates
+    so the longer left is immovable the greater the length, and this is decided by duplicates...
 
-    when a duplicate is encountered, we move left to where the duplicate is , that means we have restarted,counting one, as right - left is 0 then plus 1
+    when a duplicate is encountered, we move left by one , that means we have restarted
 
-    Why we need a map -> we need to know the indexes of the duplicates so we know where to move left to i.e window start to
+    Why we need a map -> we need to know the indexes of the duplicates so we know where to move left to by one step i.e window start to
      */
 
 
     public static int findTheLongestSubstring(String word) {
 
-        // Always pre-process
+        // Always pre-process // preprocess adbcay
 
         int left = 0;
         int maxLen = 0;
